@@ -1,0 +1,57 @@
+@use '@/styles/base';
+
+.buttton_container {
+  border-radius: 999px;
+  transition: all 0.3s;
+  height: 40px;
+  width: 40px;
+  background-color: transparent;
+  border: none;
+
+  .icon {
+    color: rgb(24 37 51 / 60%);
+  }
+
+  .icon_green {
+    color: #2e7d32; // зелёный оттенок (пример)
+  }
+}
+
+.buttton_container_green {
+  border: none;
+
+  .icon_green {
+    color: rgb(1 150 65 / 60%);
+  }
+
+  &:hover {
+    .icon_green {
+      color: rgb(1 150 65 / 60%);
+    }
+  }
+
+  &:active {
+    background-color: rgb(1 150 65 / 8%);
+  }
+}
+
+.buttton_container_small {
+  width: 24px;
+  height: 24px;
+  border-radius: 100px;
+  transition: all 0.3s;
+}
+
+.buttton_container:hover {
+  .icon {
+    color: rgb(24 37 51 / 100%);
+  }
+
+  .icon_green {
+    color: #2e7d32;
+  }
+}
+
+.buttton_container:active {
+  background-color: rgb(24 37 51 / 8%);
+}

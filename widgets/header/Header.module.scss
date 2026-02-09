@@ -1,0 +1,51 @@
+@use '@/styles/base';
+
+.header {
+  width: 100%;
+  height: auto;
+  background: base.$white;
+  border-bottom: 1px solid base.$dark_05;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 0;
+  caret-color: transparent;
+  position: fixed;
+  top: 0;
+  z-index: 999;
+}
+
+.content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  @include base.container;
+}
+
+.logoLink {
+  @include base.h_2;
+
+  color: base.$dark;
+  cursor: pointer;
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+.userInfo {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
+  .userName {
+    white-space: nowrap;
+    display: inline;
+
+    @include base.h_5;
+  }
+}

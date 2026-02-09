@@ -1,0 +1,44 @@
+@use '@/styles/base';
+
+.grey {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: min-content;
+  border-radius: 12px;
+  background: none;
+  border: none;
+  color: base.$white;
+}
+
+.standart {
+  padding: 12px 24px;
+
+  @include base.h_5;
+}
+
+.big {
+  padding: 16px 64px;
+
+  @include base.h_2;
+}
+
+.grey {
+  background: base.$dark_08;
+  color: base.$dark_60;
+}
+
+.circle_grey {
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  border-radius: 50%;
+  padding: unset;
+}
+
+.circle_grey {
+  background: base.$dark_08;
+  color: base.$dark_60;
+}

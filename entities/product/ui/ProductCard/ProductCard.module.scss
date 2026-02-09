@@ -1,0 +1,64 @@
+@use '@/styles/base';
+
+.product_card {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  gap: 10px;
+  align-items: center;
+  width: 100%;
+  min-height: 300px;
+
+  button {
+    margin-top: auto;
+
+    @media (width <= 480px) {
+      align-self: center;
+    }
+  }
+}
+
+.product_image {
+  max-height: 192px;
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+}
+
+.product_info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  position: relative;
+  padding-top: 20px;
+}
+
+.product_category {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: translateY(-50%);
+  display: flex;
+  justify-content: center;
+  align-self: start;
+  padding: 3px 10px;
+  border-radius: 8px;
+  z-index: 1;
+}
+
+.product_title,
+.product_price {
+  @include base.h_4;
+
+  text-align: start;
+
+  @media (width <= 480px) {
+    align-self: center;
+  }
+}
+
+.product_price,
+.product_category {
+  @include base.h_5;
+}

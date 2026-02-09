@@ -1,0 +1,62 @@
+@use '@/styles/base';
+
+.spinner_background {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  min-height: 100px;
+  background-color: transparent;
+
+  &_fullscreen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    min-height: 100vh;
+    background-color: transparent;
+    z-index: 9999;
+  }
+
+  &:has(+ *) {
+    flex: 1;
+  }
+}
+
+.spinner {
+  border: 6px solid base.$dark_10;
+  border-top: 6px solid base.$dark;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  caret-color: transparent;
+
+  &_small {
+    width: 30px;
+    height: 30px;
+    border-width: 4px;
+  }
+
+  &_medium {
+    width: 50px;
+    height: 50px;
+    border-width: 6px;
+  }
+
+  &_large {
+    width: 70px;
+    height: 70px;
+    border-width: 8px;
+  }
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}

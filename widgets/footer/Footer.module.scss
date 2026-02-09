@@ -1,0 +1,21 @@
+@use '@/styles/base';
+
+.footer {
+  position: relative;
+  background-color: base.$white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 0;
+  gap: 40px;
+  border: 1px solid base.$dark_05;
+}
+
+.date {
+  @include base.h_4;
+}
+
+.text {
+  @include base.h_5;
+}

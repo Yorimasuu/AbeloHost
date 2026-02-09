@@ -1,0 +1,36 @@
+@use '@/styles/base';
+
+.loginPage {
+  position: relative;
+  top: 140px;
+}
+
+.container {
+  @include base.container;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card,
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: center;
+}
+
+.title {
+  @include base.h_2;
+}
+
+.subtitle {
+  @include base.h_5;
+}

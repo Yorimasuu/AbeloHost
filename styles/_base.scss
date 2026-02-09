@@ -1,0 +1,161 @@
+// Цвета
+$dark: rgb(22 22 22 / 100%);
+$dark_90: rgb(22 22 22 / 90%);
+$dark_80: rgb(22 22 22 / 80%);
+$dark_75: rgb(22 22 22 / 75%);
+$dark_60: rgb(22 22 22 / 60%);
+$dark_30: rgb(22 22 22 / 30%);
+$dark_15: rgb(22 22 22 / 15%);
+$dark_10: rgb(22 22 22 / 10%);
+$dark_08: rgb(22 22 22 / 8%);
+$dark_05: rgb(22 22 22 / 5%);
+$dark_03: rgb(22 22 22 / 3%);
+$white: rgb(255 255 255 / 100%);
+$error: rgb(238 32 36 / 100%);
+$error_15: rgb(238 32 36 / 15%);
+$error_05: rgb(238 32 36 / 5%);
+
+@mixin container {
+  width: 100%;
+  max-width: 95%;
+  min-width: 300px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+// Типографика
+@mixin h_1 {
+  font-weight: 700;
+  font-size: 60px;
+
+  @media (width <= 1280px) {
+    font-size: 50px;
+  }
+
+  @media (width <= 768px) {
+    font-size: 26px;
+  }
+}
+
+@mixin h_2 {
+  font-weight: 600;
+  font-size: 32px;
+
+  @media (width <= 768px) {
+    font-size: 24px;
+  }
+}
+
+@mixin h_3 {
+  font-weight: 600;
+  font-size: 22px;
+
+  @media (width <= 768px) {
+    font-size: 20px;
+  }
+
+  @media (width <= 479px) {
+    font-size: 16px;
+  }
+}
+
+@mixin h_4 {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.2;
+
+  @media (width <= 768px) {
+    font-size: 16px;
+  }
+
+  @media (width <= 479px) {
+    font-size: 14px;
+  }
+}
+
+@mixin h_5 {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.4;
+
+  @media (width <= 768px) {
+    font-size: 14px;
+  }
+
+  @media (width <= 479px) {
+    font-size: 12px;
+  }
+}
+
+@mixin text_1 {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-size: 13px;
+
+  @media (width <= 479px) {
+    font-size: 13px;
+  }
+}
+
+@mixin text_1m {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-size: 13px;
+
+  @media (width <= 479px) {
+    font-size: 13px;
+  }
+}
+
+@mixin error_text {
+  @include text_1m;
+
+  color: $error;
+}
+
+@mixin base_input {
+  padding: 12px 18px;
+  width: 100%;
+  border: 2px solid $dark_15;
+  border-radius: 12px;
+
+  @include text_1;
+
+  color: $dark;
+  overflow-y: auto;
+  outline: none;
+
+  &::placeholder {
+    color: $dark_30;
+  }
+
+  &:hover {
+    background: $dark_03;
+    border: 2px solid $dark_15;
+  }
+
+  &:active {
+    background: $dark_03;
+    border: 2px solid $dark_60;
+  }
+
+  &:focus {
+    background: $dark_05;
+    border: 2px solid $dark_60;
+    outline: none;
+  }
+
+  &:disabled {
+    border: 1px solid $dark_15;
+    opacity: 0.3;
+  }
+
+  &::-webkit-scrollbar-track {
+    margin: 8px;
+  }
+}
+
+@mixin input_error {
+  background: $error_05;
+  border: 2px solid $error;
+}

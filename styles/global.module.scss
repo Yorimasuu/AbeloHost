@@ -1,0 +1,54 @@
+@use '@/styles/base';
+
+.main_section_gap_100 {
+  position: relative;
+  top: 70px;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 100vh;
+  min-width: 300px;
+  gap: 100px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.main_section_gap_100_padding {
+  @include base.container;
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+  flex: 1;
+}
+
+.loadingWrapper {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+}
+
+@media (width <= 1279px) {
+  .main_section_gap_100 {
+    gap: 80px;
+  }
+
+  .main_section_gap_100_padding {
+    padding: 0 24px;
+    gap: 80px;
+  }
+}
+
+@media (width <= 767px) {
+  .main_section_gap_100 {
+    gap: 60px;
+  }
+
+  .main_section_gap_100_padding {
+    gap: 60px;
+    padding: 0;
+  }
+}

@@ -1,0 +1,32 @@
+@use '@/styles/base';
+
+.add_to_cart {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: space-between;
+  cursor: pointer;
+  border: 1px solid #000;
+  border-radius: 8px;
+  background-color: transparent;
+  transition:
+    border-color 0.2s ease-in-out,
+    color 0.2s ease-in-out;
+  padding: 3px;
+  align-self: start;
+  min-width: 180px;
+
+  &:hover {
+    border-color: base.$dark_15;
+    color: base.$dark_15;
+  }
+
+  &:active {
+    border-color: base.$dark_15;
+    opacity: 0.75;
+    color: base.$dark_15;
+  }
+
+  &:disabled {
+    opacity: 0.3;
+  }
+}

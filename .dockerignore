@@ -1,0 +1,46 @@
+# Зависимости
+node_modules
+npm-debug.log
+yarn-debug.log*
+yarn-error.log*
+
+# Сборка
+.next
+dist
+build
+out
+
+# Docker
+Dockerfile
+.dockerignore
+docker-compose*.yml
+
+# Git
+.git
+.gitignore
+.gitattributes
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# Документация
+README.md
+*.md
+
+# Переменные окружения
+.env
+.env*.local
+.env.production
+.env.development
+
+# Тесты и покрытие
+coverage
+*.log
+.nyc_output
+
+# Разное
+.DS_Store
+Thumbs.db
